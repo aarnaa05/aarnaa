@@ -685,7 +685,7 @@
 
     <section class="hero" id="about">
         <div class="hero-content">
-            <img src="images/aarna.png" alt="Aarna Shrimali" class="profile-photo">
+            <img src="images/Pfp.jpeg" alt="Aarna Shrimali" class="profile-photo">
 
             <h1>
                 <span>a</span><span>a</span><span>r</span><span>n</span><span>a</span><span>a</span>
@@ -718,6 +718,7 @@
             <span class="skill-badge">Revit</span>
             <span class="skill-badge">AutoCAD</span>
             <span class="skill-badge">Rhino 3D</span>
+            <span class="skill-badge">Grasshopper</span>
             <span class="skill-badge">Creative Coding</span>
             <span class="skill-badge">Morse Code</span>
             <span class="skill-badge">Graphic Design</span>
@@ -736,11 +737,29 @@
             <h2 class="section-title reveal" style="font-size: 14px; margin-bottom: 4rem;">Click on Cards to Expand</h2>
             
             <div class="projects-grid">
+                <div class="project-card reveal" onclick="openModal('aroha')">
+                    <div class="card-cover" style="background-image: url('images/Axo.png');"></div>
+                    <div class="card-content">
+                        <div class="project-header">
+                            <span class="project-number">01</span>
+                            <span class="project-year">Semester 5</span>
+                        </div>
+                        <h3 class="project-title">Aaroh · Convention Center</h3>
+                        <p class="project-meta">Semester 5 Studio Project · Khushilal Ground, Bhopal, MP · 12,100 sqm</p>
+                        <p class="project-description">“Where the world has not been broken up into fragments by narrow domestic walls...”<br>- Rabindranath Tagore, <em>Gitanjali</em> (1912)</p>
+                        <div class="project-tags">
+                            <span class="tag">Semester 5 Studio</span>
+                            <span class="tag">Community</span>
+                            <span class="tag">Convention Center</span>
+                            <span class="tag">Bhopal</span>
+                        </div>
+                    </div>
+                </div>
                 <div class="project-card reveal" onclick="openModal('phc')">
                     <div class="card-cover" style="background-image: url('images/phc cover image.png');"></div>
                     <div class="card-content">
                         <div class="project-header">
-                            <span class="project-number">01</span>
+                            <span class="project-number">02</span>
                             <span class="project-year">2025</span>
                         </div>
                         <h3 class="project-title">The Well of Time</h3>
@@ -762,7 +781,7 @@
                     <div class="card-cover" style="background-image: url('images/indian 1.jpeg');"></div>
                     <div class="card-content">
                         <div class="project-header">
-                            <span class="project-number">02</span>
+                            <span class="project-number">03</span>
                             <span class="project-year">Summer 2025</span>
                         </div>
                         <h3 class="project-title">NSA+ Internship</h3>
@@ -796,7 +815,7 @@
                     <div class="card-cover" style="background-image: url('images/indian 2 1.jpeg');"></div>
                     <div class="card-content">
                         <div class="project-header">
-                            <span class="project-number">03</span>
+                            <span class="project-number">04</span>
                             <span class="project-year">Personal</span>
                         </div>
                         <h3 class="project-title">Creative Coding</h3>
@@ -816,7 +835,7 @@
                     <div class="card-cover" style="background-image: url('images/bird-new1.jpeg');"></div>
                     <div class="card-content">
                         <div class="project-header">
-                            <span class="project-number">04</span>
+                            <span class="project-number">05</span>
                             <span class="project-year">2024</span>
                         </div>
                         <h3 class="project-title">100 Sparrow Project</h3>
@@ -849,7 +868,7 @@
                 <div class="project-card reveal" onclick="openModal('graphic')">
                     <div class="card-cover" style="background-image: url('images/eyey.jpeg');"></div>
                     <div class="project-header">
-                        <span class="project-number">05</span>
+                        <span class="project-number">06</span>
                         <span class="project-year">2020-Present</span>
                     </div>
                     <h3 class="project-title">Freelance Graphic Design</h3>
@@ -883,7 +902,7 @@
                      <div class="card-cover" style="background-image: url('images/leadership honor.png');"></div>
                      <div class="card-content">
                         <div class="project-header">
-                            <span class="project-number">06</span>
+                            <span class="project-number">07</span>
                             <span class="project-year">Ongoing</span>
                         </div>
                         <h3 class="project-title">Leadership & Honors</h3>
@@ -903,7 +922,7 @@
                      <div class="card-cover" style="background-image: url('images/creative and personal.png');"></div>
                      <div class="card-content">
                         <div class="project-header">
-                            <span class="project-number">07</span>
+                            <span class="project-number">08</span>
                             <span class="project-year">Creative</span>
                         </div>
                         <h3 class="project-title">Creative & Personal</h3>
@@ -922,7 +941,7 @@
                  <div class="project-card reveal" onclick="openModal('firstyear')">
                      <div class="card-cover" style="background-image: url('images/stars.png');"></div>
                      <div class="project-header">
-                         <span class="project-number">08</span>
+                         <span class="project-number">09</span>
                          <span class="project-year">2024-25</span>
                      </div>
                      <h3 class="project-title">First Year Design Studio</h3>
@@ -1230,6 +1249,36 @@
         </div>
     </div>
 
+    <div id="arohaModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('aroha')">&times;</button>
+            <h2 class="modal-title">Aaroh · Convention Center</h2>
+            <p class="project-meta">Semester 5 Studio Project</p>
+            <div class="modal-section">
+                <p><strong>Site area:</strong> 12,100 sqm<br><strong>Location:</strong> Khushilal Ground, Bhopal, MP</p>
+                <blockquote>“Where the world has not been broken up into fragments by narrow domestic walls...”<br>- Rabindranath Tagore, <em>Gitanjali</em> (1912)</blockquote>
+                <p>A convention centre is built for moments when people come together: to exchange ideas, share knowledge and take part in events larger than themselves. Yet those moments are temporary. This building asks what kind of public life can remain when the delegates have left and the halls fall quiet. It leaves no threshold for a conversation to linger or a stranger to become a neighbour.</p>
+                <p>Aaroh-derived from the Sanskrit root for ascent—anchors itself in the unhurried, conversational soul of Bhopal, a city defined by its lakes, lingering evenings, and quiet invitation to pause. Rather than sitting upon the site as a closed institutional block, the architecture folds the earth upward into an accessible civic ghat, extending the formal life of the convention into the open air.</p>
+                <p>Each stepped contour invites the body into a slow, deliberate climb where the boundaries between delegate and citizen dissolve. For those stepping out of the halls below, the ascending terraces offer a natural spilling-out ground—an informal landscape to walk, sit, and carry forward fleeting introductions into genuine community.</p>
+                <p>For the wider city, the roof remains a generous everyday promenade overlooking the stillness of Kaliyasot, ensuring the building belongs to Bhopal even when the halls are empty.</p>
+                <p>At the saddle of this folded terrain, the roof dips inward toward a central glazed oculus that draws zenithal daylight into the halls while framing a quiet well of sky above. Through weight, shadow, and tactile steps, Aaroh balances the intensity of structured dialogue with an unscripted pause—offering a civic horizon where architecture is not merely entered, but inhabited together.</p>
+                <div class="image-grid">
+                    <img src="images/Axo.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Aaroh axonometric drawing">
+                    <img src="images/Site analysis.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Aaroh site analysis">
+                    <img src="images/Site plan.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Aaroh site plan">
+                </div>
+                <div class="image-grid">
+                    <img src="images/Ground floor.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Ground floor plan">
+                    <img src="images/First floor.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="First floor plan">
+                    <img src="images/Second floor.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Second floor plan">
+                    <img src="images/Third floor.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Third floor plan">
+                    <img src="images/Section.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Aaroh section">
+                    <img src="images/Elevation.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Aaroh elevation">
+                    <img src="images/Render.png" class="grid-img zoomable" onclick="openLightbox(this.src)" alt="Aaroh rendering">
+                </div>
+            </div>
+        </div>
+    </div>
     <div id="extraModal" class="modal">
         <div class="modal-content">
             <button class="modal-close" onclick="closeModal('extra')">&times;</button>
@@ -1413,6 +1462,8 @@
     </script>
 </body>
 </html>
+
+
 
 
 
